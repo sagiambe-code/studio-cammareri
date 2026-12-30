@@ -1,0 +1,21 @@
+/*
+Theme Name: Studio Cammareri
+Description: Tema su misura per lo Studio Dentistico Cammareri. Il design è bloccato, i contenuti si cambiano dal menu «Studio» della bacheca.
+Author: Filo, bottega creativa
+Author URI: https://www.filobottega.it/
+Version: 1.0
+Requires at least: 6.4
+Requires PHP: 7.4
+License: GPLv2 or later
+Text Domain: cammareri
+*/
+.cam-testo{max-width:720px;margin:0 auto;padding:clamp(32px,6vw,72px) 20px clamp(56px,8vw,96px);font-size:18px;line-height:1.6;color:#24494C}
+.cam-testo h1,.cam-testo h2{font-family:'Fraunces',Georgia,serif;font-weight:500;color:#0E3B3F;letter-spacing:-.015em}
+.cam-testo h1{margin:0 0 28px;font-size:clamp(42px,7vw,68px);line-height:1.04}
+.cam-testo h2{margin:40px 0 10px;font-size:clamp(24px,3vw,30px);line-height:1.15}
+.cam-testo p,.cam-testo ul{margin:0 0 16px}
+.cam-testo a{text-underline-offset:3px}
+.cam-manca{background:#FFF1B8;color:#5A4300;padding:0 4px;border-radius:4px}
+/* Una, due o tre persone: restano centrate. */
+.gente-1{grid-template-columns:minmax(0,220px)!important;justify-content:center}
+@media (min-width:761px){.gente-1,.gente-2,.gente-3{justify-content:center}.gente-1{grid-template-columns:260px!important}.gente-2{grid-template-columns:repeat(2,260px)!important}.gente-3{grid-template-columns:repeat(3,260px)!important}}
